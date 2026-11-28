@@ -1,0 +1,26 @@
+# Hand-written Karachi queries: query|from|to   (blank side = null)
+# Real ways people type. Exact stop names from normalized-stops.json on the right.
+saddar se gulshan chorangi kaise jaun|Saddar|Gulshan Chorangi
+tower se sohrab goth jana hai|Tower|Sohrab Goth
+nazimabad chowrangi to north nazimabad|Nazimabad Chowrangi|North Nazimabad
+bhai malir se airport kaise pohanchun|Malir|Airport
+liaquatabad se tariq road ki bus batao|Liaquatabad|Tariq Road
+gulistan e johar se saddar|Gulistan-e-Johar|Saddar
+clifton se defence more|Clifton|Defence More
+shershah se surjani town|Shershah|Surjani
+faqir colony se karachi university|Faqir Colony|Karachi University
+metroville se bahadurabad bus|Metroville|Bahadurabad
+asoo goth se tower|Asoo Goth|Tower
+cantt station se gulshan e iqbal|Cantt Station|Gulshan-e-Iqbal
+main karachi university pe hoon mujhe saddar jana hai|Karachi University|Saddar
+korangi se landhi jana hai|Korangi No. 1|Landhi 89
+tariq road chowrangi se nazimabad chowrangi 1|Tariq Road Chowrangi|Nazimabad Chowrangi 1
+surjani chowrangi se tower bus number kya hai|Surjani Chowrangi|Tower
+airport to faqir colony|Airport|Faqir Colony
+north nazimabad block m se saddar|North Nazimabad Block M|Saddar
+gulshan chorangi se metroville 3|Gulshan Chorangi|Metroville 3
+sohrab goth se clifton kaise jayen|Sohrab Goth|Clifton
+bahadurabad jana hai|Bahadurabad|
+saddar kaise jaun||Saddar
+malir cantt se gulshan-e-iqbal jana hai|Malir Cantt|Gulshan-e-Iqbal
+shershah chowrangi se landhi|Shershah Chowrangi|Landhi 89

@@ -1,0 +1,18 @@
+# Hand-written held-out queries the model never trains on: query|from|to
+# Different phrasing from hand_train.txt on purpose.
+yaar mujhe tower se saddar jana hai plz batao|Tower|Saddar
+gulshan chorangi sy north nazimabad tk ka rasta|Gulshan Chorangi|North Nazimabad
+abhi main sohrab goth mein hoon, gulistan e johar pohanchna hai|Sohrab Goth|Gulistan-e-Johar
+karachi univ se malir cantt bus mil sakti hai?|Karachi University|Malir Cantt
+clifton se airport jane ka tareeqa kya hai|Clifton|Airport
+metroville 3 se faqir colony|Metroville 3|Faqir Colony
+iqbal block 5 chowrangi se tariq road chowrangi|Gulshan-e-Iqbal Block 5 Chowrangi|Tariq Road Chowrangi
+saddar se landhi 89 kitne stop hain bus mein|Saddar|Landhi 89
+surjani town ki taraf se nazimabad aana hai|Surjani|Nazimabad Chowrangi
+liaquatabad no 10 se bahadurabad|Liaquatabad No 10|Bahadurabad
+defence se shershah chowrangi tak|Defence|Shershah Chowrangi
+asoo goth se cantt station jana hai bhai|Asoo Goth|Cantt Station
+how do i get from malir to tower|Malir|Tower
+north nazimabad block m se gulshan-e-iqbal|North Nazimabad Block M|Gulshan-e-Iqbal
+kya bus ka kiraya badh gaya hai||
+is app pe live tracking hai kya||

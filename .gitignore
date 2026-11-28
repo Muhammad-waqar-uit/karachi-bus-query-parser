@@ -1,0 +1,15 @@
+# This repo holds sources only; weights live on Hugging Face.
+venv/
+out/
+lora-out*/
+merged/
+*.gguf
+*.safetensors
+llama-src/
+llama-bin/
+results/*.json
+
+# Personal working notes stay in the local checkout, not the public repo.
+DATA-AND-SUBMISSION.md
+MOBILE.md
+SESSION-LOG.md
