@@ -102,12 +102,10 @@ to regenerate the files, set `STOPS_PATH` to an available `normalized-stops.json
 Fine-tune of Qwen2.5-0.5B-Instruct (Apache-2.0). Stop names include OpenStreetMap
 data (© OpenStreetMap contributors, ODbL).
 
-## Authorship and repository history
+## Project authorship and repository history
 
 Project, dataset design, model training and evaluation: Muhammad Waqar
-([@Muhammad-waqar-uit](https://github.com/Muhammad-waqar-uit)). GitHub Copilot
-assisted with preparing this repository snapshot; the original project authorship
-remains with Muhammad Waqar.
+([@Muhammad-waqar-uit](https://github.com/Muhammad-waqar-uit)).
 
 This is a separate source snapshot from
 [karachi-bus-route-finder](https://github.com/Muhammad-waqar-uit/karachi-bus-route-finder).

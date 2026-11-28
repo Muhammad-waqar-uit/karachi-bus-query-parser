@@ -15,8 +15,6 @@ installable PWA and Capacitor Android app for Karachi bus routes. Without the mo
 the app can only be searched by exact stop name; with it, a full messy sentence works.
 
 Project author: Muhammad Waqar ([@Muhammad-waqar-uit](https://github.com/Muhammad-waqar-uit)).
-GitHub Copilot assisted with preparing the separate source repository; it did not
-change the attribution of the original project and model work.
 
 ## Why we built it
 
